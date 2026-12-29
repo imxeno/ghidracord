@@ -61,7 +61,7 @@ public class GhidracordPlugin extends ProgramPlugin {
         String desc = this.getCurrentProgram().getName();
 
         String status = null;
-        if (this.getTool().getToolName().equals("CodeBrowser")) {// current function name
+        if (this.currentLocation != null && this.getTool().getToolName().equals("CodeBrowser")) {// current function name
             Address currentAddress = this.currentLocation.getAddress();
             if (currentAddress != null) {
                 FunctionManager functionManager = currentProgram.getFunctionManager();
